@@ -1,0 +1,141 @@
+habilitarDropdown: true
+
+# ======================================================
+# MOTIVOS DE PARADA
+# ======================================================
+motivosParada:
+  Despesca:
+    - Início de Despesca
+    - Outros (descrever)
+
+  Energia:
+    - Falta de energia
+    - Falta de água
+    - Outros (descrever)
+
+  Elétrica:
+    - Falha elétrica
+    - Curto circuito
+    - Outros (descrever)
+
+  Operacional:
+    - Troca de martelo
+    - Procura de minério
+    - Obstrução no moinho
+    - Limpeza do moinho
+    - Abertura de moinho
+    - Abertura de britador
+    - Ajuste de escamas
+    - Ajuste nas grelhas
+    - Outros (descrever)
+
+  Hidráulica:
+    - Falha hidráulica
+    - Vazamento
+    - Outros (descrever)
+
+  Manutenção programada:
+    - Manutenção no moinho
+    - Manutenção na grelha
+    - Manutenção na bomba
+    - Manutenção no fervedouro
+    - Reparo estrutural
+    - Outros (descrever)
+
+  Manutenção corretiva:
+    - Manutenção corretiva
+    - Falha mecânica
+    - Substituição de equipamento
+    - Outros (descrever)
+
+  Incidente:
+    - Incêndio
+    - Incêndio de origem elétrica
+    - Deslizamento
+    - Acidente
+    - Outros (descrever)
+
+  Externo (clima / terceiros):
+    - Chuva forte
+    - Vento forte
+    - Alagamento
+    - Parada de segurança
+    - Sem turno
+    - Outros (descrever)
+
+  Outros:
+    - Outros (descrever)
+
+# ======================================================
+# MOTIVOS DE LIBERAÇÃO
+# ======================================================
+motivosLiberacao:
+  Despesca:
+    - Despesca finalizada
+    - Outros (descrever)
+
+  Energia:
+    - Energia restabelecida
+    - Sistema estabilizado
+    - Testado e liberado
+    - Outros (descrever)
+
+  Elétrica:
+    - Reparo elétrico realizado
+    - Componente elétrico substituído
+    - Curto-circuito eliminado
+    - Sistema energizado
+    - Testado e liberado
+    - Outros (descrever)
+
+  Operacional:
+    - Sem minério
+    - Troca concluída
+    - Ajuste realizado
+    - Limpeza concluída
+    - Obstrução removida
+    - Operação normalizada
+    - Testado e liberado
+    - Outros (descrever)
+
+  Hidráulica:
+    - Vazamento sanado
+    - Reparo hidráulico realizado
+    - Sistema pressurizado
+    - Testado e liberado
+    - Outros (descrever)
+
+  Manutenção programada:
+    - Manutenção concluída
+    - Inspeção final realizada
+    - Equipamento liberado
+    - Testado e liberado
+    - Outros (descrever)
+
+  Manutenção corretiva:
+    - Correção realizada
+    - Peça substituída
+    - Reparo mecânico concluído
+    - Equipamento substituído
+    - Testado e liberado
+    - Outros (descrever)
+
+  Incidente:
+    - Área isolada e liberada
+    - Situação controlada
+    - Equipamento inspecionado
+    - Operação liberada pela segurança
+    - Testado e liberado
+    - Outros (descrever)
+
+  Externo (clima / terceiros):
+    - Condições normalizadas
+    - Área liberada
+    - Retorno seguro autorizado
+    - Testado e liberado
+    - Outros (descrever)
+
+  Outros:
+    - Liberação manual
+    - Testado e liberado
+    - Outros (descrever)
